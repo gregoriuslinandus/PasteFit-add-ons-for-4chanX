@@ -2,7 +2,7 @@
 
 Paste a large screenshot or drop a short video into a thread. PasteFit prepares the attachment locally and hands it to Quick Reply. You review it and submit the post yourself.
 
-**[Install PasteFit 2.0](https://raw.githubusercontent.com/gregoriuslinandus/PasteFit/main/PasteFit.user.js)** · [Tampermonkey](https://www.tampermonkey.net/) · [4chan X](https://github.com/ccd0/4chan-x)
+**[Install PasteFit 2.0](https://github.com/gregoriuslinandus/PasteFit-add-ons-for-4chanX/raw/refs/heads/main/PasteFit.user.js)** · [Tampermonkey](https://www.tampermonkey.net/) · [4chan X](https://github.com/ccd0/4chan-x)
 
 ## Install
 
