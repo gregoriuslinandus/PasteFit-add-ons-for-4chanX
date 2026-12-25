@@ -1,0 +1,7 @@
+{
+  "name":"pastefit",
+  "version":"2.0.0",
+  "private":true,
+  "scripts":{"build":"node build.mjs","test":"node --check PasteFit.user.js && node build.mjs --check"},
+  "devDependencies":{"mediabunny":"1.66.8","esbuild":"0.28.2"}
+}
